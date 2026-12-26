@@ -66,6 +66,52 @@ export default function SponsorshipPage() {
         </div>
       </div>
 
+
+      <Section title="2027 athlete development & competition preparation project" id="csr-project">
+        <div className="overflow-hidden rounded-[1.75rem] border border-[#48e5e0]/20 bg-gradient-to-br from-[#10233a] via-[#0c1728] to-[#111827] p-6 sm:p-9">
+          <div className="grid gap-8 lg:grid-cols-[1.1fr_.9fr]">
+            <div>
+              <p className="text-xs font-extrabold uppercase tracking-[.25em] text-[#48e5e0]">CSR / foundation project concept</p>
+              <h2 className="mt-3 text-3xl font-black leading-tight text-white sm:text-4xl">Help build a supported pathway for a national-level kickboxing athlete.</h2>
+              <p className="mt-4 text-sm leading-7 text-slate-300">A time-bound 2027 preparation project to support structured training, camp preparation and participation planning for national and international kickboxing opportunities. The project will be backed by an itemised budget, available event documents, invoices/receipts and a post-project utilisation report.</p>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <a href="mailto:kickboxerharsh@gmail.com?subject=CSR%20Project%20Support%20-%20Harsh%20Bharti" className="inline-flex items-center gap-2 rounded-lg bg-[#e8c56a] px-5 py-3 text-sm font-bold text-[#101827]">Discuss CSR project <ArrowUpRight className="h-4 w-4" /></a>
+                <a href={downloads.sponsorshipProposal} className="inline-flex items-center gap-2 rounded-lg border border-white/20 px-5 py-3 text-sm font-bold text-white">Request project proposal <ArrowUpRight className="h-4 w-4" /></a>
+              </div>
+            </div>
+            <div className="rounded-2xl border border-[#e8c56a]/25 bg-[#e8c56a]/[.06] p-5 sm:p-6">
+              <p className="text-xs font-bold uppercase tracking-[.22em] text-[#e8c56a]">Preliminary project requirement</p>
+              <p className="mt-2 text-4xl font-black text-white">₹3,00,000</p>
+              <p className="mt-1 text-xs leading-5 text-slate-400">Working estimate; final amount subject to supporting documents and quotations.</p>
+              <div className="mt-6 space-y-4">
+                <div className="border-t border-white/10 pt-4">
+                  <div className="flex items-center justify-between gap-3"><span className="text-sm font-semibold text-white">Immediate selection-related requirement</span><strong className="text-lg text-[#e8c56a]">₹1,00,000</strong></div>
+                  <p className="mt-1 text-xs leading-5 text-slate-400">Requirement communicated by the athlete; supporting official documentation to be provided to the funding partner.</p>
+                </div>
+                <div className="border-t border-white/10 pt-4">
+                  <div className="flex items-center justify-between gap-3"><span className="text-sm font-semibold text-white">Preparation and camp budget</span><strong className="text-lg text-[#e8c56a]">₹2,00,000</strong></div>
+                  <p className="mt-1 text-xs leading-5 text-slate-400">Training, camp, nutrition support and travel/preparation costs; itemised quotations to be attached before approval.</p>
+                </div>
+              </div>
+              <p className="mt-5 border-t border-white/10 pt-4 text-xs leading-5 text-slate-400">Partial support has been indicated by existing supporters. The remaining requirement and any committed amounts will be reconciled in the formal proposal; no unverified balance is advertised here.</p>
+            </div>
+          </div>
+          <div className="mt-8 border-t border-white/10 pt-6">
+            <h3 className="text-lg font-bold text-white">2027 target competition calendar</h3>
+            <div className="mt-4 grid gap-3 md:grid-cols-3">
+              <div className="rounded-xl border border-white/10 bg-white/[.035] p-4"><p className="text-xs font-bold text-[#48e5e0]">11–17 JANUARY 2027</p><p className="mt-2 font-semibold text-white">South Asian Kickboxing Championship</p><p className="mt-1 text-sm text-slate-400">Nepal</p></div>
+              <div className="rounded-xl border border-white/10 bg-white/[.035] p-4"><p className="text-xs font-bold text-[#48e5e0]">11–14 FEBRUARY 2027</p><p className="mt-2 font-semibold text-white">3rd Thailand Kickboxing World Cup</p><p className="mt-1 text-sm text-slate-400">Bangkok, Thailand</p></div>
+              <div className="rounded-xl border border-white/10 bg-white/[.035] p-4"><p className="text-xs font-bold text-[#48e5e0]">26–30 MARCH 2027</p><p className="mt-2 font-semibold text-white">6th India Open International Kickboxing Cup</p><p className="mt-1 text-sm text-slate-400">New Delhi, India</p></div>
+            </div>
+            <p className="mt-4 text-xs leading-5 text-slate-500">These are planned target events based on calendar details supplied by the athlete. Personal selection, eligibility, entry, registration and participation are not confirmed.</p>
+          </div>
+          <div className="mt-6 rounded-xl border border-[#e8c56a]/20 bg-[#e8c56a]/[.04] p-4">
+            <p className="text-sm font-bold text-[#f5d98b]">Important CSR eligibility note</p>
+            <p className="mt-2 text-xs leading-6 text-slate-400">This is a project concept for CSR/foundation review, not a claim that an individual athlete can directly receive eligible CSR expenditure. A company’s CSR team must confirm the sport’s Schedule VII eligibility, athlete representation status and the permitted implementation route. Where required, implementation must be through an eligible Section 8 company, registered public trust or society with applicable registrations and CSR-1. Any international travel/training component must also meet the applicable Indian-sports-person exception and documentation requirements. Sponsor branding/marketing should be handled separately from CSR funding.</p>
+          </div>
+        </div>
+      </Section>
+
       <Section title="Why partner with this journey">
         <div className="grid gap-4 md:grid-cols-3">
           {partnerValue.map(({ icon: Icon, title, text }) => (
