@@ -14,7 +14,7 @@ import { athlete, downloads, sponsorPackages, SITE_URL } from "../../data/athlet
 export const metadata: Metadata = {
   title: "Athlete Sponsorship | Partner with Harsh Bharti",
   description:
-    "Explore sponsorship opportunities with Harsh Bharti, an Indian Full Contact kickboxing athlete. Review competition results, partnership benefits, and the preliminary ₹3–4 lakh international campaign target.",
+    "Explore sponsorship opportunities with Harsh Bharti, an Indian Full Contact kickboxing athlete. Review competition results, partnership benefits, and the combined ₹3.5 lakh campaign target for the 2027 Thailand Kickboxing World Cup and WAKO Senior World Championship.",
   alternates: { canonical: `${SITE_URL}/sponsorship` },
   openGraph: {
     title: "Partner with Harsh Bharti",
@@ -58,16 +58,16 @@ export default function SponsorshipPage() {
             </div>
             <div className="rounded-2xl border border-[#e8c56a]/30 bg-[#e8c56a]/[0.07] p-5">
               <p className="text-xs font-bold uppercase tracking-[.22em] text-[#e8c56a]">Preliminary target</p>
-              <p className="mt-2 text-2xl font-black text-white">₹3–4 lakh</p>
-              <p className="mt-1 text-sm text-slate-400">International campaign budget</p>
+              <p className="mt-2 text-2xl font-black text-white">₹3.5 lakh</p>
+              <p className="mt-1 text-sm text-slate-400">Two international 2027 targets</p>
             </div>
           </div>
-          <p className="mt-4 max-w-3xl text-xs leading-6 text-slate-500">The WAKO Senior World Kickboxing Championship 2027 in Tashkent is a target only. Selection, eligibility, dates, participation, and the preliminary budget require official confirmation.</p>
+          <p className="mt-4 max-w-3xl text-xs leading-6 text-slate-500">The 3rd Thailand Kickboxing World Cup is officially listed for 3–8 February 2027 in Bangkok. The WAKO Senior, Veterans and Para-kickboxing World Championship is listed for 18–28 November 2027 in Tashkent. These are official event details, not confirmation of Harsh Bharti’s individual selection, qualification or participation.</p>
         </div>
       </div>
 
 
-      <Section title="2027 athlete development & competition preparation project" id="csr-project">
+      <Section title="2027 international competition preparation project" id="csr-project">
         <div className="overflow-hidden rounded-[1.75rem] border border-[#48e5e0]/20 bg-gradient-to-br from-[#10233a] via-[#0c1728] to-[#111827] p-6 sm:p-9">
           <div className="grid gap-8 lg:grid-cols-[1.1fr_.9fr]">
             <div>
@@ -81,16 +81,16 @@ export default function SponsorshipPage() {
             </div>
             <div className="rounded-2xl border border-[#e8c56a]/25 bg-[#e8c56a]/[.06] p-5 sm:p-6">
               <p className="text-xs font-bold uppercase tracking-[.22em] text-[#e8c56a]">Preliminary project requirement</p>
-              <p className="mt-2 text-4xl font-black text-white">₹3,00,000</p>
-              <p className="mt-1 text-xs leading-5 text-slate-400">Working estimate; final amount subject to supporting documents and quotations.</p>
+              <p className="mt-2 text-4xl font-black text-white">₹3,50,000</p>
+              <p className="mt-1 text-xs leading-5 text-slate-400">Combined preliminary funding target for preparation and participation planning for both international events. Itemised costs and existing contributions must be verified.</p>
               <div className="mt-6 space-y-4">
                 <div className="border-t border-white/10 pt-4">
-                  <div className="flex items-center justify-between gap-3"><span className="text-sm font-semibold text-white">Immediate selection-related requirement</span><strong className="text-lg text-[#e8c56a]">₹1,00,000</strong></div>
-                  <p className="mt-1 text-xs leading-5 text-slate-400">Requirement communicated by the athlete; supporting official documentation to be provided to the funding partner.</p>
+                  <div className="flex items-center justify-between gap-3"><span className="text-sm font-semibold text-white">Event preparation, travel and participation planning</span><strong className="text-lg text-[#e8c56a]">₹1,50,000</strong></div>
+                  <p className="mt-1 text-xs leading-5 text-slate-400">Working allocation only; to be finalised against federation requirements, quotations and approved travel/entry documents.</p>
                 </div>
                 <div className="border-t border-white/10 pt-4">
-                  <div className="flex items-center justify-between gap-3"><span className="text-sm font-semibold text-white">Preparation and camp budget</span><strong className="text-lg text-[#e8c56a]">₹2,00,000</strong></div>
-                  <p className="mt-1 text-xs leading-5 text-slate-400">Training, camp, nutrition support and travel/preparation costs; itemised quotations to be attached before approval.</p>
+                  <div className="flex items-center justify-between gap-3"><span className="text-sm font-semibold text-white">Training, coaching and competition camp</span><strong className="text-lg text-[#e8c56a]">₹2,00,000</strong></div>
+                  <p className="mt-1 text-xs leading-5 text-slate-400">Working allocation only; includes proposed training, camp and nutrition preparation, subject to itemised quotations.</p>
                 </div>
               </div>
               <p className="mt-5 border-t border-white/10 pt-4 text-xs leading-5 text-slate-400">Partial support has been indicated by existing supporters. The remaining requirement and any committed amounts will be reconciled in the formal proposal; no unverified balance is advertised here.</p>
@@ -100,10 +100,10 @@ export default function SponsorshipPage() {
             <h3 className="text-lg font-bold text-white">2027 target competition calendar</h3>
             <div className="mt-4 grid gap-3 md:grid-cols-3">
               <div className="rounded-xl border border-white/10 bg-white/[.035] p-4"><p className="text-xs font-bold text-[#48e5e0]">11–17 JANUARY 2027</p><p className="mt-2 font-semibold text-white">South Asian Kickboxing Championship</p><p className="mt-1 text-sm text-slate-400">Nepal</p></div>
-              <div className="rounded-xl border border-white/10 bg-white/[.035] p-4"><p className="text-xs font-bold text-[#48e5e0]">11–14 FEBRUARY 2027</p><p className="mt-2 font-semibold text-white">3rd Thailand Kickboxing World Cup</p><p className="mt-1 text-sm text-slate-400">Bangkok, Thailand</p></div>
-              <div className="rounded-xl border border-white/10 bg-white/[.035] p-4"><p className="text-xs font-bold text-[#48e5e0]">26–30 MARCH 2027</p><p className="mt-2 font-semibold text-white">6th India Open International Kickboxing Cup</p><p className="mt-1 text-sm text-slate-400">New Delhi, India</p></div>
+              <div className="rounded-xl border border-white/10 bg-white/[.035] p-4"><p className="text-xs font-bold text-[#48e5e0]">3–8 FEBRUARY 2027</p><p className="mt-2 font-semibold text-white">3rd Thailand Kickboxing World Cup</p><p className="mt-1 text-sm text-slate-400">Bangkok, Thailand</p></div>
+              <div className="rounded-xl border border-white/10 bg-white/[.035] p-4"><p className="text-xs font-bold text-[#48e5e0]">25–30 MARCH 2027</p><p className="mt-2 font-semibold text-white">6th India Open International Kickboxing Cup</p><p className="mt-1 text-sm text-slate-400">New Delhi, India</p></div>
             </div>
-            <p className="mt-4 text-xs leading-5 text-slate-500">These are planned target events based on calendar details supplied by the athlete. Personal selection, eligibility, entry, registration and participation are not confirmed.</p>
+            <p className="mt-4 text-xs leading-5 text-slate-500">Dates and venues are listed in WAKO event information and the 2027 WAKO calendar. Harsh Bharti’s individual selection, eligibility, qualification, entry, registration and participation are not confirmed. The ₹3.5 lakh figure is a preliminary combined campaign target, not an official event fee or confirmed cost quote.</p>
           </div>
           <div className="mt-6 rounded-xl border border-[#e8c56a]/20 bg-[#e8c56a]/[.04] p-4">
             <p className="text-sm font-bold text-[#f5d98b]">Important CSR eligibility note</p>
