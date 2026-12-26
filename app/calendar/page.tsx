@@ -63,9 +63,10 @@ export default function CalendarPage() {
           })}
         </div>
         <div className="mt-8 rounded-2xl border border-white/10 bg-white/[0.03] p-5 text-sm leading-6 text-white/55">
-          Dates and host locations shown above reflect the newly released federation calendar details supplied by the athlete. These calendar listings do not confirm Harsh Bharti’s personal entry, eligibility, selection, qualification, registration, or participation. Confirm individual requirements and travel costs with the relevant federation before making commitments.
+          Event dates and host venues below are checked against WAKO event information and the 2027 WAKO calendar. These official event listings do not confirm Harsh Bharti’s personal entry, eligibility, selection, qualification, registration, or participation. Confirm individual requirements and travel costs with the relevant federation before making commitments.
           <div className="mt-3 flex flex-wrap gap-4">
-            <a className="inline-flex items-center gap-1 text-gold underline" href="https://www.wako.sport/event-list" target="_blank" rel="noreferrer">WAKO event list <ArrowUpRight className="h-3 w-3" /></a>
+            <a className="inline-flex items-center gap-1 text-gold underline" href="https://www.wako.sport/event-details/3rd-thailand-kickboxing-world-cup-2027" target="_blank" rel="noreferrer">Official Thailand World Cup event page <ArrowUpRight className="h-3 w-3" /></a>
+            <a className="inline-flex items-center gap-1 text-gold underline" href="https://kickboxingeurope.com/events/wako-world-championship/" target="_blank" rel="noreferrer">Senior World Championship event details <ArrowUpRight className="h-3 w-3" /></a>
             <a className="inline-flex items-center gap-1 text-gold underline" href="https://www.wakoindia.org/calendar/" target="_blank" rel="noreferrer">WAKO India calendar <ArrowUpRight className="h-3 w-3" /></a>
           </div>
         </div>
@@ -97,8 +98,8 @@ export default function CalendarPage() {
       <section className="container-page pb-24 pt-12">
         <div className="rounded-[2rem] border border-gold/30 bg-gradient-to-r from-gold/10 via-black to-black p-8 text-center sm:p-12">
           <p className="text-sm uppercase tracking-[0.3em] text-gold">Sponsorship campaign</p>
-          <h2 className="mt-4 font-display text-3xl sm:text-4xl">Help Fund the World Championship Goal</h2>
-          <p className="mx-auto mt-4 max-w-2xl text-white/70">Funding target: <strong className="text-white">{sponsorshipGoal.requestedFunding}</strong>. Current sponsorship: <strong className="text-white">{sponsorshipGoal.currentFunding}</strong>.</p>
+          <h2 className="mt-4 font-display text-3xl sm:text-4xl">Help Fund Two International 2027 Targets</h2>
+          <p className="mx-auto mt-4 max-w-2xl text-white/70">Combined target for the Thailand World Cup and Senior World Championship: <strong className="text-white">{sponsorshipGoal.requestedFunding}</strong>. Current support: <strong className="text-white">{sponsorshipGoal.currentFunding}</strong>.</p>
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-white/50">Selection and participation are not yet confirmed. Budget is preliminary and must be supported by official information and quotations.</p>
           <div className="mt-7 flex flex-wrap justify-center gap-4">
             <a href="/sponsorship" className="rounded-full bg-gold px-7 py-3 font-semibold text-black transition hover:scale-105">Sponsorship details</a>
