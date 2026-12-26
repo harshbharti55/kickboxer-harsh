@@ -85,7 +85,7 @@ export default function SponsorshipPage() {
               <p className="mt-1 text-xs leading-5 text-slate-400">Preliminary fundraising target for preparation and participation planning for the WAKO Senior World Championship only. Final itemised costs and the funding gap must be verified.</p>
               <div className="mt-6 rounded-xl border border-white/10 bg-white/[.035] p-4">
                 <p className="text-sm font-semibold text-white">Senior World Championship campaign requirement</p>
-                <p className="mt-2 text-sm leading-6 text-slate-400">The ₹3,50,000 estimate covers the preparation and participation plan for both the Thailand World Cup and Senior World Championship. A detailed event-wise cost split will be published only after travel, accommodation, entry, camp and other quotations are verified.</p>
+                <p className="mt-2 text-sm leading-6 text-slate-400">The ₹6–7 lakh target is a preliminary overall campaign estimate for the Senior World Championship only. An itemised budget will be shared after travel, accommodation, entry, camp and other quotations are verified.</p>
               </div>
               <p className="mt-5 border-t border-white/10 pt-4 text-xs leading-5 text-slate-400">Partial support has been indicated by existing supporters. The remaining requirement and any committed amounts will be reconciled in the formal proposal; no unverified balance is advertised here.</p>
             </div>
@@ -95,7 +95,7 @@ export default function SponsorshipPage() {
             <div className="mt-4 grid gap-3 md:grid-cols-1">
               <div className="rounded-xl border border-[#e8c56a]/30 bg-[#e8c56a]/[.06] p-5"><p className="text-xs font-bold text-[#48e5e0]">18–28 NOVEMBER 2027</p><p className="mt-2 text-xl font-semibold text-white">WAKO Senior World Kickboxing Championship</p><p className="mt-1 text-sm text-slate-400">Tashkent, Uzbekistan</p></div>
             </div>
-            <p className="mt-4 text-xs leading-5 text-slate-500">Dates and venues are listed in WAKO event information and the 2027 WAKO calendar. Harsh Bharti’s individual selection, eligibility, qualification, entry, registration and participation are not confirmed. The ₹3.5 lakh figure is a preliminary combined campaign target, not an official event fee or confirmed cost quote.</p>
+            <p className="mt-4 text-xs leading-5 text-slate-500">The date and host city are listed in the WAKO 2027 calendar. Harsh Bharti’s individual selection, eligibility, qualification, entry, registration and participation are not confirmed. The ₹6–7 lakh figure is a preliminary fundraising target, not an official event fee or confirmed cost quote.</p>
           </div>
           <div className="mt-6 rounded-xl border border-[#e8c56a]/20 bg-[#e8c56a]/[.04] p-4">
             <p className="text-sm font-bold text-[#f5d98b]">Important CSR eligibility note</p>
@@ -123,6 +123,7 @@ export default function SponsorshipPage() {
               {index === 2 ? <span className="absolute right-4 top-4 rounded-full bg-[#e8c56a] px-3 py-1 text-[10px] font-black uppercase tracking-wider text-[#0a0e18]">Featured</span> : null}
               <p className="text-xs font-bold uppercase tracking-[.3em] text-[#e8c56a]">{p.tier} partner</p>
               <h3 className="mt-2 text-2xl font-black text-white">{p.name}</h3>
+              <p className="mt-2 text-sm font-bold text-[#48e5e0]">{p.contribution}</p>
               <ul className="mt-5 space-y-3 text-sm leading-5 text-slate-300">
                 {p.perks.map((perk) => <li key={perk} className="flex gap-3"><Check aria-hidden className="mt-0.5 h-4 w-4 shrink-0 text-[#48e5e0]" /><span>{perk}</span></li>)}
               </ul>
