@@ -83,15 +83,9 @@ export default function SponsorshipPage() {
               <p className="text-xs font-bold uppercase tracking-[.22em] text-[#e8c56a]">Preliminary project requirement</p>
               <p className="mt-2 text-4xl font-black text-white">₹3,50,000</p>
               <p className="mt-1 text-xs leading-5 text-slate-400">Combined preliminary funding target for preparation and participation planning for both international events. Itemised costs and existing contributions must be verified.</p>
-              <div className="mt-6 space-y-4">
-                <div className="border-t border-white/10 pt-4">
-                  <div className="flex items-center justify-between gap-3"><span className="text-sm font-semibold text-white">Event preparation, travel and participation planning</span><strong className="text-lg text-[#e8c56a]">₹1,50,000</strong></div>
-                  <p className="mt-1 text-xs leading-5 text-slate-400">Working allocation only; to be finalised against federation requirements, quotations and approved travel/entry documents.</p>
-                </div>
-                <div className="border-t border-white/10 pt-4">
-                  <div className="flex items-center justify-between gap-3"><span className="text-sm font-semibold text-white">Training, coaching and competition camp</span><strong className="text-lg text-[#e8c56a]">₹2,00,000</strong></div>
-                  <p className="mt-1 text-xs leading-5 text-slate-400">Working allocation only; includes proposed training, camp and nutrition preparation, subject to itemised quotations.</p>
-                </div>
+              <div className="mt-6 rounded-xl border border-white/10 bg-white/[.035] p-4">
+                <p className="text-sm font-semibold text-white">Combined campaign requirement</p>
+                <p className="mt-2 text-sm leading-6 text-slate-400">The ₹3,50,000 estimate covers the preparation and participation plan for both the Thailand World Cup and Senior World Championship. A detailed event-wise cost split will be published only after travel, accommodation, entry, camp and other quotations are verified.</p>
               </div>
               <p className="mt-5 border-t border-white/10 pt-4 text-xs leading-5 text-slate-400">Partial support has been indicated by existing supporters. The remaining requirement and any committed amounts will be reconciled in the formal proposal; no unverified balance is advertised here.</p>
             </div>
