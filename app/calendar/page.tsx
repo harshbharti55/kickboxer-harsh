@@ -24,7 +24,7 @@ export default function CalendarPage() {
           <div className="mt-14 grid gap-5 sm:grid-cols-3">
             {[
               { icon: Trophy, value: "2018–2026", label: "Competition record" },
-              { icon: Globe, value: "2027", label: "International goals" },
+              { icon: Globe, value: "2027", label: "World Championship target" },
               { icon: Handshake, value: sponsorshipGoal.requestedFunding, label: "World Championship funding target" },
             ].map((item) => {
               const Icon = item.icon;
@@ -41,7 +41,7 @@ export default function CalendarPage() {
       <section className="container-page py-12 sm:py-16">
         <div className="mx-auto max-w-3xl text-center">
           <p className="text-sm uppercase tracking-[0.3em] text-gold">2027 · planned goals</p>
-          <h2 className="mt-4 font-display text-4xl sm:text-5xl">Target Competition Calendar</h2>
+          <h2 className="mt-4 font-display text-4xl sm:text-5xl">Senior World Championship Target</h2>
           <p className="mt-5 leading-8 text-white/65">{PLANNED_NOTE}</p>
         </div>
         <div className="mt-10 grid gap-5 lg:grid-cols-2">
@@ -63,10 +63,11 @@ export default function CalendarPage() {
           })}
         </div>
         <div className="mt-8 rounded-2xl border border-white/10 bg-white/[0.03] p-5 text-sm leading-6 text-white/55">
-          Dates and host locations shown above reflect the newly released federation calendar details supplied by the athlete. These calendar listings do not confirm Harsh Bharti’s personal entry, eligibility, selection, qualification, registration, or participation. Confirm individual requirements and travel costs with the relevant federation before making commitments.
+          The Senior World Championship date and host city are checked against the WAKO 2027 calendar. These official event listings do not confirm Harsh Bharti’s personal entry, eligibility, selection, qualification, registration, or participation. Confirm individual requirements and travel costs with the relevant federation before making commitments.
           <div className="mt-3 flex flex-wrap gap-4">
-            <a className="inline-flex items-center gap-1 text-gold underline" href="https://www.wako.sport/event-list" target="_blank" rel="noreferrer">WAKO event list <ArrowUpRight className="h-3 w-3" /></a>
-            <a className="inline-flex items-center gap-1 text-gold underline" href="https://www.wakoindia.org/calendar/" target="_blank" rel="noreferrer">WAKO India calendar <ArrowUpRight className="h-3 w-3" /></a>
+            
+            <a className="inline-flex items-center gap-1 text-gold underline" href="https://kickboxingeurope.com/events/wako-world-championship/" target="_blank" rel="noreferrer">Senior World Championship event details <ArrowUpRight className="h-3 w-3" /></a>
+            
           </div>
         </div>
       </section>
@@ -97,9 +98,9 @@ export default function CalendarPage() {
       <section className="container-page pb-24 pt-12">
         <div className="rounded-[2rem] border border-gold/30 bg-gradient-to-r from-gold/10 via-black to-black p-8 text-center sm:p-12">
           <p className="text-sm uppercase tracking-[0.3em] text-gold">Sponsorship campaign</p>
-          <h2 className="mt-4 font-display text-3xl sm:text-4xl">Help Fund the World Championship Goal</h2>
-          <p className="mx-auto mt-4 max-w-2xl text-white/70">Funding target: <strong className="text-white">{sponsorshipGoal.requestedFunding}</strong>. Current sponsorship: <strong className="text-white">{sponsorshipGoal.currentFunding}</strong>.</p>
-          <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-white/50">Selection and participation are not yet confirmed. Budget is preliminary and must be supported by official information and quotations.</p>
+          <h2 className="mt-4 font-display text-3xl sm:text-4xl">Support the 2027 Senior World Championship</h2>
+          <p className="mx-auto mt-4 max-w-2xl text-white/70">Preliminary target for the WAKO Senior World Championship: <strong className="text-white">{sponsorshipGoal.requestedFunding}</strong>. </p>
+          <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-white/50">Harsh Bharti’s selection, qualification, entry and participation are not confirmed. The ₹6–7 lakh target is preliminary and will be supported by an itemised budget and quotations.</p>
           <div className="mt-7 flex flex-wrap justify-center gap-4">
             <a href="/sponsorship" className="rounded-full bg-gold px-7 py-3 font-semibold text-black transition hover:scale-105">Sponsorship details</a>
             <a href="/cv" className="rounded-full border border-white/20 px-7 py-3 font-semibold text-white transition hover:border-gold hover:text-gold">View athlete CV</a>

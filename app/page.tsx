@@ -35,6 +35,21 @@ export default function Page() {
 
       <Hero />
 
+      <section className="border-y border-sky-200/15 bg-[#0a1b2d] py-10 sm:py-14">
+        <div className="container-page grid gap-6 lg:grid-cols-[1.1fr_.9fr] lg:items-center">
+          <div>
+            <p className="text-xs font-extrabold uppercase tracking-[.28em] text-[#e8c56a]">2027 international target · athlete calendar</p>
+            <h2 className="mt-3 font-display text-3xl text-white sm:text-4xl">WAKO SENIOR WORLD KICKBOXING CHAMPIONSHIP</h2>
+            <p className="mt-3 text-sm leading-6 text-sky-100/65">18–28 November 2027 · Tashkent, Uzbekistan</p>
+            <p className="mt-2 text-xs leading-5 text-white/45">Listed in the WAKO 2027 calendar. Harsh Bharti’s personal selection, qualification, entry and participation are not confirmed.</p>
+          </div>
+          <div className="flex flex-wrap gap-3 lg:justify-end">
+            <Link href="/calendar" className="inline-flex items-center gap-2 rounded-lg border border-[#e8c56a]/40 px-5 py-3 text-sm font-bold text-[#f5d98b] transition hover:bg-[#e8c56a]/10">View full 2027 calendar <ArrowUpRight className="h-4 w-4" /></Link>
+            <Link href="/sponsorship#csr-project" className="inline-flex items-center gap-2 rounded-lg bg-[#e8c56a] px-5 py-3 text-sm font-bold text-[#101827] transition hover:brightness-110">CSR project support <ArrowUpRight className="h-4 w-4" /></Link>
+          </div>
+        </div>
+      </section>
+
       <section className="relative overflow-hidden border-t border-white/10 bg-[linear-gradient(140deg,rgba(18,48,79,.96),rgba(8,24,43,.97)_55%,rgba(12,34,56,.96))] py-16 sm:py-20 lg:py-24">
         <div className="pointer-events-none absolute -right-24 top-0 h-80 w-80 rounded-full bg-sky-400/10 blur-[100px]" aria-hidden="true" />
         <div className="container-page relative z-10">
@@ -60,7 +75,7 @@ export default function Page() {
               </div>
             ))}
           </div>
-          <p className="mt-4 text-xs leading-5 text-white/45">2027 Senior World Championship is a target only. Selection, eligibility, event dates and participation are not confirmed.</p>
+          <p className="mt-4 text-xs leading-5 text-white/45">The Senior World Championship is a target only. Individual selection, qualification, entry and participation are not confirmed.</p>
 
           <div className="mt-16 sm:mt-20">
             <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">

@@ -98,85 +98,59 @@ export interface PlannedGoal {
   note?: string;
 }
 
-/** Tentative planning windows only; not official event dates or confirmed entries. */
+/** Official event date; athlete-specific selection and participation remain unconfirmed. */
 export const plannedGoals2027: PlannedGoal[] = [
   {
-    name: "South Asian Kickboxing Championship 2027",
+    name: "WAKO Senior World Kickboxing Championship 2027",
     status: "Planned goal",
-    planningWindow: "11–17 January 2027",
-    targetLocation: "Nepal",
-    note: "Date and host country are from the newly released federation calendar supplied by the athlete. Personal entry, selection, eligibility and participation are not confirmed.",
-  },
-  {
-    name: "3rd Thailand Kickboxing World Cup 2027",
-    status: "Planned goal",
-    planningWindow: "11–14 February 2027",
-    targetLocation: "Bangkok, Thailand",
-    note: "Date and venue are from the newly released federation calendar supplied by the athlete. Personal entry, selection, eligibility and participation are not confirmed.",
-  },
-  {
-    name: "6th India Open International Kickboxing Cup 2027",
-    status: "Planned goal",
-    planningWindow: "26–30 March 2027",
-    targetLocation: "New Delhi, India",
-    note: "Date and host city are from the newly released federation calendar supplied by the athlete. Personal entry, selection, eligibility and participation are not confirmed.",
-  },
-  {
-    name: "WAKO Senior World Kickboxing Championship",
-    status: "Planned goal",
-    planningWindow: "2027 — exact dates to be confirmed",
-    targetLocation: "Tashkent, Uzbekistan (target)",
-    note: "Separate long-term international target. Selection, eligibility, event dates, funding and participation are not confirmed.",
+    planningWindow: "18–28 November 2027",
+    targetLocation: "Tashkent, Uzbekistan",
+    note: "The WAKO 2027 calendar lists the Senior, Veterans and Para-kickboxing World Championship in Tashkent, 18–28 November 2027. Harsh Bharti’s individual selection, qualification, entry and participation are not confirmed.",
   },
 ];
 
 export const sponsorshipGoal = {
   event: "WAKO Senior World Kickboxing Championship 2027",
   location: "Tashkent, Uzbekistan",
-  requestedFunding: "₹3,00,000–₹4,00,000",
-  currentFunding: "₹0 — seeking sponsorship",
+  requestedFunding: "₹6–7 lakh",
+  currentFunding: "Partial support indicated; amount reconciliation pending",
   selectionStatus: "Not yet confirmed",
   contactEmail: "kickboxerharsh@gmail.com",
-  note: "Budget is preliminary and must be validated with official event information and actual quotations.",
+  note: "Preliminary fundraising target for preparation and participation planning for the WAKO Senior World Championship 2027 only. The final itemised budget and funding gap must be verified with official event documents and supplier quotations.",
 } as const;
 
 export const sponsorPackages = [
   {
-    tier: "Bronze",
-    name: "Support Partner",
-    perks: ["Website logo", "Social media mention", "Appreciation certificate", "Event recognition"],
+    tier: "Title Sponsor",
+    name: "Presenting Partner",
+    contribution: "₹3,00,000–₹3,50,000 (proposed)",
+    perks: ["Proposed title association: “Harsh Bharti’s World Championship Campaign powered by [Brand]”", "Top-priority logo placement on agreed campaign creatives and athlete website", "Dedicated sponsor announcement and agreed social media features", "Brand integration in approved training and preparation content", "Post-campaign impact and utilisation report"],
   },
   {
-    tier: "Silver",
-    name: "Official Partner",
-    perks: ["Everything in Bronze", "Jersey logo", "Media mentions", "Event photos", "Brand promotion"],
+    tier: "Official Sponsor",
+    name: "Official Campaign Partner",
+    contribution: "₹1,50,000–₹2,00,000 (proposed)",
+    perks: ["Official sponsor designation for the campaign", "Prominent logo placement on agreed digital creatives", "Dedicated social media acknowledgement", "Brand mention in campaign updates", "Post-campaign report"],
   },
   {
-    tier: "Gold",
-    name: "Premium Partner",
-    perks: [
-      "Everything in Silver",
-      "Training gear branding",
-      "Promotional videos",
-      "Campaign collaboration",
-      "Social campaigns",
-      "Priority exposure",
-    ],
+    tier: "Associate Sponsor",
+    name: "Associate Partner",
+    contribution: "₹50,000–₹1,00,000 (proposed)",
+    perks: ["Associate sponsor designation", "Logo placement on selected campaign materials", "Social media acknowledgement", "Preparation journey updates"],
   },
   {
-    tier: "Title",
-    name: "Exclusive Partner",
-    perks: [
-      "Everything included",
-      "Front jersey branding",
-      "International exposure",
-      "Press conference branding",
-      "Exclusive campaigns",
-      "Long-term partnership",
-      "Highest brand visibility",
-    ],
+    tier: "Supporting Partner",
+    name: "Supporting Sponsor",
+    contribution: "₹10,000–₹50,000 or in-kind support (proposed)",
+    perks: ["Supporting partner acknowledgement", "Website or campaign logo listing", "Thank-you social media mention", "Recognition in the post-campaign report"],
   },
-] as const;
+  {
+    tier: "Official Equipment / Nutrition Partner",
+    name: "Product & Performance Partner",
+    contribution: "Product or service support (to be agreed)",
+    perks: ["Partner acknowledgement by category", "Agreed product-in-use content", "Website partner listing", "Campaign impact acknowledgement"],
+  },
+];
 
 export const downloads = {
   cv: "/downloads/Harsh-Bharti-CV.pdf",
