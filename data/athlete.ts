@@ -110,9 +110,9 @@ export const plannedGoals2027: PlannedGoal[] = [
   {
     name: "3rd Thailand Kickboxing World Cup 2027",
     status: "Planned goal",
-    planningWindow: "11–14 February 2027",
+    planningWindow: "3–8 February 2027",
     targetLocation: "Bangkok, Thailand",
-    note: "Date and venue are from the newly released federation calendar supplied by the athlete. Personal entry, selection, eligibility and participation are not confirmed.",
+    note: "Official WAKO event page and invitation list 3–8 February 2027 at Bangkok Youth Centre Thai-Japanese Stadium. Harsh Bharti’s individual entry, selection and participation are not confirmed.",
   },
   {
     name: "6th India Open International Kickboxing Cup 2027",
@@ -124,20 +124,20 @@ export const plannedGoals2027: PlannedGoal[] = [
   {
     name: "WAKO Senior World Kickboxing Championship",
     status: "Planned goal",
-    planningWindow: "2027 — exact dates to be confirmed",
+    planningWindow: "18–28 November 2027",
     targetLocation: "Tashkent, Uzbekistan (target)",
-    note: "Separate long-term international target. Selection, eligibility, event dates, funding and participation are not confirmed.",
+    note: "WAKO 2027 calendar lists the Senior, Veterans and Para-kickboxing World Championship in Tashkent, 18–28 November 2027. Harsh Bharti’s individual selection, qualification and participation are not confirmed.",
   },
 ];
 
 export const sponsorshipGoal = {
-  event: "WAKO Senior World Kickboxing Championship 2027",
+  event: "3rd Thailand Kickboxing World Cup 2027 + WAKO Senior World Championship 2027",
   location: "Tashkent, Uzbekistan",
-  requestedFunding: "₹3,00,000–₹4,00,000",
-  currentFunding: "₹0 — seeking sponsorship",
+  requestedFunding: "₹3,50,000",
+  currentFunding: "Partial support indicated; amount reconciliation pending",
   selectionStatus: "Not yet confirmed",
   contactEmail: "kickboxerharsh@gmail.com",
-  note: "Budget is preliminary and must be validated with official event information and actual quotations.",
+  note: "Combined preliminary funding target for preparation and participation planning for both international events. Itemised costs, existing contributions and final funding gap must be verified with official documents and quotations.",
 } as const;
 
 export const sponsorPackages = [
