@@ -39,9 +39,9 @@ export default function Page() {
         <div className="container-page grid gap-6 lg:grid-cols-[1.1fr_.9fr] lg:items-center">
           <div>
             <p className="text-xs font-extrabold uppercase tracking-[.28em] text-[#e8c56a]">Next 2027 target · athlete calendar</p>
-            <h2 className="mt-3 font-display text-3xl text-white sm:text-4xl">SOUTH ASIAN KICKBOXING CHAMPIONSHIP</h2>
-            <p className="mt-3 text-sm leading-6 text-sky-100/65">11–17 January 2027 · Nepal</p>
-            <p className="mt-2 text-xs leading-5 text-white/45">Listed as a target from the federation calendar information supplied by the athlete. Harsh Bharti’s personal selection, entry and participation are not confirmed.</p>
+            <h2 className="mt-3 font-display text-3xl text-white sm:text-4xl">3RD THAILAND KICKBOXING WORLD CUP</h2>
+            <p className="mt-3 text-sm leading-6 text-sky-100/65">3–8 February 2027 · Bangkok, Thailand — 3rd Thailand Kickboxing World Cup</p>
+            <p className="mt-2 text-xs leading-5 text-white/45">Official WAKO event listing: 3–8 February 2027, Bangkok. Harsh Bharti’s personal selection, entry and participation are not confirmed. The WAKO Senior World Championship follows on 18–28 November 2027 in Tashkent.</p>
           </div>
           <div className="flex flex-wrap gap-3 lg:justify-end">
             <Link href="/calendar" className="inline-flex items-center gap-2 rounded-lg border border-[#e8c56a]/40 px-5 py-3 text-sm font-bold text-[#f5d98b] transition hover:bg-[#e8c56a]/10">View full 2027 calendar <ArrowUpRight className="h-4 w-4" /></Link>
