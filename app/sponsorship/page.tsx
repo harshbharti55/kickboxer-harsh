@@ -12,9 +12,9 @@ import SponsorInquiryForm from "../../components/athlete/SponsorInquiryForm";
 import { athlete, downloads, sponsorPackages, SITE_URL } from "../../data/athlete";
 
 export const metadata: Metadata = {
-  title: "Athlete Sponsorship | Partner with Harsh Bharti",
+  title: "Senior World Championship Sponsorship | Harsh Bharti",
   description:
-    "Explore sponsorship opportunities with Harsh Bharti, an Indian Full Contact kickboxing athlete. Review competition results, partnership benefits, and the combined ₹3.5 lakh campaign target for the 2027 Thailand Kickboxing World Cup and WAKO Senior World Championship.",
+    "Explore sponsorship opportunities with Harsh Bharti, an Indian Full Contact kickboxing athlete. Review competition results, partnership benefits, and the ₹6–7 lakh preliminary campaign target for the 2027 WAKO Senior World Championship.",
   alternates: { canonical: `${SITE_URL}/sponsorship` },
   openGraph: {
     title: "Partner with Harsh Bharti",
@@ -58,22 +58,22 @@ export default function SponsorshipPage() {
             </div>
             <div className="rounded-2xl border border-[#e8c56a]/30 bg-[#e8c56a]/[0.07] p-5">
               <p className="text-xs font-bold uppercase tracking-[.22em] text-[#e8c56a]">Preliminary target</p>
-              <p className="mt-2 text-2xl font-black text-white">₹3.5 lakh</p>
-              <p className="mt-1 text-sm text-slate-400">Two international 2027 targets</p>
+              <p className="mt-2 text-2xl font-black text-white">₹6–7 lakh</p>
+              <p className="mt-1 text-sm text-slate-400">One international 2027 target</p>
             </div>
           </div>
-          <p className="mt-4 max-w-3xl text-xs leading-6 text-slate-500">The 3rd Thailand Kickboxing World Cup is officially listed for 3–8 February 2027 in Bangkok. The WAKO Senior, Veterans and Para-kickboxing World Championship is listed for 18–28 November 2027 in Tashkent. These are official event details, not confirmation of Harsh Bharti’s individual selection, qualification or participation.</p>
+          <p className="mt-4 max-w-3xl text-xs leading-6 text-slate-500">The WAKO 2027 calendar lists the Senior, Veterans and Para-kickboxing World Championship for 18–28 November 2027 in Tashkent, Uzbekistan. This event listing does not confirm Harsh Bharti’s individual selection, qualification or participation.</p>
         </div>
       </div>
 
 
-      <Section title="2027 international competition preparation project" id="csr-project">
+      <Section title="2027 Senior World Championship preparation project" id="csr-project">
         <div className="overflow-hidden rounded-[1.75rem] border border-[#48e5e0]/20 bg-gradient-to-br from-[#10233a] via-[#0c1728] to-[#111827] p-6 sm:p-9">
           <div className="grid gap-8 lg:grid-cols-[1.1fr_.9fr]">
             <div>
               <p className="text-xs font-extrabold uppercase tracking-[.25em] text-[#48e5e0]">CSR / foundation project concept</p>
               <h2 className="mt-3 text-3xl font-black leading-tight text-white sm:text-4xl">Help build a supported pathway for a national-level kickboxing athlete.</h2>
-              <p className="mt-4 text-sm leading-7 text-slate-300">A time-bound 2027 preparation project to support structured training, camp preparation and participation planning for national and international kickboxing opportunities. The project will be backed by an itemised budget, available event documents, invoices/receipts and a post-project utilisation report.</p>
+              <p className="mt-4 text-sm leading-7 text-slate-300">A time-bound 2027 preparation project to support structured training, camp preparation and participation planning for the WAKO Senior World Championship. The project will be backed by an itemised budget, available event documents, invoices/receipts and a post-project utilisation report.</p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <a href="mailto:kickboxerharsh@gmail.com?subject=CSR%20Project%20Support%20-%20Harsh%20Bharti" className="inline-flex items-center gap-2 rounded-lg bg-[#e8c56a] px-5 py-3 text-sm font-bold text-[#101827]">Discuss CSR project <ArrowUpRight className="h-4 w-4" /></a>
                 <a href={downloads.sponsorshipProposal} className="inline-flex items-center gap-2 rounded-lg border border-white/20 px-5 py-3 text-sm font-bold text-white">Request project proposal <ArrowUpRight className="h-4 w-4" /></a>
@@ -81,21 +81,19 @@ export default function SponsorshipPage() {
             </div>
             <div className="rounded-2xl border border-[#e8c56a]/25 bg-[#e8c56a]/[.06] p-5 sm:p-6">
               <p className="text-xs font-bold uppercase tracking-[.22em] text-[#e8c56a]">Preliminary project requirement</p>
-              <p className="mt-2 text-4xl font-black text-white">₹3,50,000</p>
-              <p className="mt-1 text-xs leading-5 text-slate-400">Combined preliminary funding target for preparation and participation planning for both international events. Itemised costs and existing contributions must be verified.</p>
+              <p className="mt-2 text-4xl font-black text-white">₹6–7 lakh</p>
+              <p className="mt-1 text-xs leading-5 text-slate-400">Preliminary fundraising target for preparation and participation planning for the WAKO Senior World Championship only. Final itemised costs and the funding gap must be verified.</p>
               <div className="mt-6 rounded-xl border border-white/10 bg-white/[.035] p-4">
-                <p className="text-sm font-semibold text-white">Combined campaign requirement</p>
+                <p className="text-sm font-semibold text-white">Senior World Championship campaign requirement</p>
                 <p className="mt-2 text-sm leading-6 text-slate-400">The ₹3,50,000 estimate covers the preparation and participation plan for both the Thailand World Cup and Senior World Championship. A detailed event-wise cost split will be published only after travel, accommodation, entry, camp and other quotations are verified.</p>
               </div>
               <p className="mt-5 border-t border-white/10 pt-4 text-xs leading-5 text-slate-400">Partial support has been indicated by existing supporters. The remaining requirement and any committed amounts will be reconciled in the formal proposal; no unverified balance is advertised here.</p>
             </div>
           </div>
           <div className="mt-8 border-t border-white/10 pt-6">
-            <h3 className="text-lg font-bold text-white">2027 target competition calendar</h3>
-            <div className="mt-4 grid gap-3 md:grid-cols-3">
-              <div className="rounded-xl border border-white/10 bg-white/[.035] p-4"><p className="text-xs font-bold text-[#48e5e0]">11–17 JANUARY 2027</p><p className="mt-2 font-semibold text-white">South Asian Kickboxing Championship</p><p className="mt-1 text-sm text-slate-400">Nepal</p></div>
-              <div className="rounded-xl border border-white/10 bg-white/[.035] p-4"><p className="text-xs font-bold text-[#48e5e0]">3–8 FEBRUARY 2027</p><p className="mt-2 font-semibold text-white">3rd Thailand Kickboxing World Cup</p><p className="mt-1 text-sm text-slate-400">Bangkok, Thailand</p></div>
-              <div className="rounded-xl border border-white/10 bg-white/[.035] p-4"><p className="text-xs font-bold text-[#48e5e0]">25–30 MARCH 2027</p><p className="mt-2 font-semibold text-white">6th India Open International Kickboxing Cup</p><p className="mt-1 text-sm text-slate-400">New Delhi, India</p></div>
+            <h3 className="text-lg font-bold text-white">2027 target event</h3>
+            <div className="mt-4 grid gap-3 md:grid-cols-1">
+              <div className="rounded-xl border border-[#e8c56a]/30 bg-[#e8c56a]/[.06] p-5"><p className="text-xs font-bold text-[#48e5e0]">18–28 NOVEMBER 2027</p><p className="mt-2 text-xl font-semibold text-white">WAKO Senior World Kickboxing Championship</p><p className="mt-1 text-sm text-slate-400">Tashkent, Uzbekistan</p></div>
             </div>
             <p className="mt-4 text-xs leading-5 text-slate-500">Dates and venues are listed in WAKO event information and the 2027 WAKO calendar. Harsh Bharti’s individual selection, eligibility, qualification, entry, registration and participation are not confirmed. The ₹3.5 lakh figure is a preliminary combined campaign target, not an official event fee or confirmed cost quote.</p>
           </div>
@@ -132,7 +130,7 @@ export default function SponsorshipPage() {
             </li>
           ))}
         </ul>
-        <p className="mt-5 text-sm leading-6 text-slate-500">Package benefits are discussion points, not guaranteed audience reach or media placements. Final deliverables can be agreed in writing with each partner.</p>
+        <p className="mt-5 text-sm leading-6 text-slate-500">Sponsor titles, contribution bands and benefits are proposed campaign packages only. No sponsor is confirmed, and no audience reach, media placement or event accreditation is guaranteed. Final deliverables, logo use and sponsor rights require written agreement and approval from relevant event/federation authorities.</p>
       </Section>
 
       <Section title="Competition record">
